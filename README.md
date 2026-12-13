@@ -1,1 +1,1 @@
-# uzb27-agenda-0bua1w
+UZB27 · VOYAGE Uzbekistán 2027
